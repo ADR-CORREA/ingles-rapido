@@ -1,0 +1,19 @@
+{
+  "name": "Inglês Rápido — Vocabulário de Programação",
+  "short_name": "Inglês Rápido",
+  "description": "Aprenda vocabulário de inglês para programação com repetição espaçada e 7 métodos comprovados.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#0f1117",
+  "orientation": "portrait",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%230f1117'/%3E%3Ctext y='.5em' x='50%25' text-anchor='middle' dominant-baseline='middle' font-size='300'%3E%F0%9F%9A%80%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
